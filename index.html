@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ROTAFLUX — logística inteligente começa com integração.">
+  <title>ROTAFLUX | Logística inteligente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header class="site-header">
+    
+    <button class="login-trigger" id="loginOpen" aria-label="Abrir acesso"> <span class="login-icon">↗</span> <span>Entrar</span></button>
+    <a class="brand" href="#inicio" aria-label="ROTAFLUX início">
+      <span class="brand-name">ROTA<span>FLUX</span>
+      
+      <img src="assets/logo.png" alt="Logo ROTAFLUX" class="logo">
+    <span class="brand-tagline">Logística inteligente começa com integração</span>
+    </span>
+    </a>
+    <div class="menu-wrap">
+      <button class="more-trigger" id="moreOpen" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="more-menu" id="moreMenu">
+        <a href="#contato">Nos contate</a>
+        <a href="#missao">Missão</a>
+        <a href="#valores">Visão e valores</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Navegação principal">
+    <a href="#empresa">Nossa empresa</a>
+    <a href="#roteirizacao">Roteirização</a>
+    <a href="#rastreamento">Rastreamento</a>
+    <a href="#sustentabilidade">Sustentabilidade</a>
+    <a href="#membros">Membros</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot"></span> PLATAFORMA INTEGRADA DE GESTÃO LOGÍSTICA</span>
+        <h1>Sua operação em movimento.<br><em>Você no controle.</em></h1>
+        <p>Conectamos pessoas, processos e informações para transformar a gestão das entregas em uma operação digital, integrada e rastreável.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#empresa">Conheça a ROTAFLUX <span>→</span></a>
+          <a class="button button-ghost" href="#roteirizacao">Explore a plataforma</a>
+        </div>
+        <div class="hero-proof"><span>⌖</span> Mais controle. Menos falhas. Melhores decisões.</div>
+      </div>
+      <div class="hero-visual" aria-label="Ilustração abstrata de rotas logísticas">
+        <div class="map-grid"></div>
+        <svg class="route-lines" viewBox="0 0 600 470" role="img" aria-label="Trajeto conectado entre pontos de entrega">
+          <path d="M75 355 C130 280 150 300 210 245 S320 170 370 220 S465 275 525 105" />
+          <path d="M210 245 C260 330 350 350 425 300" />
+          <circle cx="75" cy="355" r="9"/><circle cx="210" cy="245" r="9"/><circle cx="370" cy="220" r="9"/><circle cx="525" cy="105" r="11"/><circle cx="425" cy="300" r="7"/>
+        </svg>
+        <div class="map-card card-one"><span class="mini-icon">⌖</span><div><b>Rota otimizada</b><small>Sequência inteligente de entregas</small></div></div>
+        <div class="map-card card-two"><span class="mini-icon">✓</span><div><b>Entrega acompanhada</b><small>Status atualizado em tempo real</small></div></div>
+        <div class="map-pin">R</div>
+        <div class="visual-caption">CONECTANDO CADA ETAPA DA OPERAÇÃO</div>
+      </div>
+    </section>
+
+    <section class="section intro-section" id="empresa">
+      <div class="section-heading">
+        <span class="eyebrow">01 / NOSSA EMPRESA</span>
+        <h2>Uma operação.<br><em>Uma única plataforma.</em></h2>
+      </div>
+      <div class="intro-content">
+        <p class="lead">A ROTAFLUX é uma proposta de plataforma integrada para organizar processos logísticos, acompanhar entregas e centralizar informações em um só lugar.</p>
+        <p>Desenvolvida para apoiar transportadoras, distribuidoras e comércios com frota própria, a solução reúne gestão de rotas, rastreamento, controle operacional, checklists e relatórios gerenciais.</p>
+        <div class="service-grid">
+          <article class="service-card"><span>⌖</span><h3>Gestão de rotas</h3><p>Organização de trajetos e acompanhamento das entregas.</p></article>
+          <article class="service-card"><span>▣</span><h3>Controle de cargas</h3><p>Registro, atualização e conferência de mercadorias.</p></article>
+          <article class="service-card"><span>✓</span><h3>Checklists digitais</h3><p>Registro de atividades e incentivo ao cumprimento dos processos.</p></article>
+          <article class="service-card"><span>▥</span><h3>Relatórios gerenciais</h3><p>Indicadores operacionais para apoiar a tomada de decisões.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="roteirizacao">
+      <div class="section-heading">
+        <span class="eyebrow">02 / ROTEIRIZAÇÃO</span>
+        <h2>Rotas mais organizadas.<br><em>Operações mais eficientes.</em></h2>
+        <p>Uma visão esquemática do fluxo de planejamento e execução das rotas.</p>
+      </div>
+      <div class="flow">
+        <article class="flow-step"><b>01</b><span class="flow-symbol">▤</span><h3>Dados da operação</h3><p>Cadastro de pedidos, endereços, veículos e prioridades.</p></article>
+        <span class="flow-arrow">→</span>
+        <article class="flow-step"><b>02</b><span class="flow-symbol">⌖</span><h3>Planejamento</h3><p>Organização dos destinos e definição da sequência de atendimento.</p></article>
+        <span class="flow-arrow">→</span>
+        <article class="flow-step"><b>03</b><span class="flow-symbol">⇄</span><h3>Rota definida</h3><p>Distribuição do trajeto para acompanhamento pelo motorista.</p></article>
+        <span class="flow-arrow">→</span>
+        <article class="flow-step"><b>04</b><span class="flow-symbol">✓</span><h3>Execução</h3><p>Registro das entregas e atualização do andamento da rota.</p></article>
+      </div>
+      <div class="technical-note"><span>i</span> O fluxo representa a proposta funcional da plataforma. A disponibilidade de integrações e otimização automática depende da implementação técnica.</div>
+    </section>
+
+    <section class="section tracking-section" id="rastreamento">
+      <div class="section-heading">
+        <span class="eyebrow">03 / RASTREAMENTO</span>
+        <h2>Da saída à entrega.<br><em>Tudo acompanhado.</em></h2>
+        <p>Gestores acompanham a operação enquanto motoristas atualizam as informações pelo aplicativo.</p>
+      </div>
+      <div class="tracking-layout">
+        <div class="tracking-map">
+          <div class="map-grid"></div>
+          <svg viewBox="0 0 600 340" preserveAspectRatio="none"><path d="M60 270 C130 210 130 115 250 150 S360 250 430 150 S510 100 550 55"/></svg>
+          <span class="track-point p1">A</span><span class="track-point p2">B</span><span class="track-point p3">C</span>
+          <div class="vehicle-tag">▰ Veículo em rota</div>
+          <div class="map-legend"><span><i class="legend-dot cyan"></i> Origem</span><span><i class="legend-dot green"></i> Entrega</span><span><i class="legend-dot white"></i> Trajeto ilustrativo</span></div>
+        </div>
+        <div class="tracking-details">
+          <article><span class="detail-number">01</span><div><h3>Localização e acompanhamento</h3><p>Visualização do andamento das entregas e das informações da rota.</p></div></article>
+          <article><span class="detail-number">02</span><div><h3>Atualização de status</h3><p>Registro das etapas e confirmação das entregas realizadas.</p></div></article>
+          <article><span class="detail-number">03</span><div><h3>Informação centralizada</h3><p>Dados operacionais reunidos para consulta e análise do gestor.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sustainability-section" id="sustentabilidade">
+      <div class="sustain-copy">
+        <span class="eyebrow">04 / SUSTENTABILIDADE</span>
+        <h2>Eficiência que também<br><em>considera o planeta.</em></h2>
+        <p>Uma operação mais organizada pode evitar deslocamentos desnecessários, apoiar o uso eficiente dos veículos e oferecer indicadores para decisões mais conscientes.</p>
+      </div>
+      <div class="sustain-cards">
+        <article><span>↗</span><h3>Menos deslocamentos desnecessários</h3><p>Planejamento de trajetos para apoiar uma operação mais eficiente.</p></article>
+        <article><span>◉</span><h3>Indicadores ambientais</h3><p>Possibilidade de acompanhar estimativas de combustível e emissões de CO₂.</p></article>
+        <article><span>♻</span><h3>Melhoria contínua</h3><p>Informações operacionais para orientar decisões e aprimorar processos.</p></article>
+      </div>
+      <p class="disclaimer">Os benefícios ambientais dependem dos dados utilizados, da operação e dos resultados efetivamente medidos.</p>
+    </section>
+
+    <section class="section team-section" id="membros">
+      <div class="section-heading centered">
+        <span class="eyebrow">05 / QUEM FAZ A ROTAFLUX</span>
+        <h2>Uma equipe conectada<br><em>pelo mesmo propósito.</em></h2>
+        <p>Conheça os responsáveis pela proposta ROTAFLUX.</p>
+      </div>
+      <div class="team-grid">
+        <article class="member-card"><img src="assets/anderson.jpg" alt="Foto de Anderson"><div class="member-info"><span>01 / LIDERANÇA</span><h3>Anderson</h3><p>Fundador e CEO</p></div></article>
+        <article class="member-card"><img src="assets/pedro-henrique.jpg" alt="Foto de Pedro Henrique"><div class="member-info"><span>02 / DESIGN</span><h3>Pedro Henrique</h3><p>Co-Fundador e Designer</p></div></article>
+        <article class="member-card"><img src="assets/joao-pedro.jpg" alt="Foto de João Pedro"><div class="member-info"><span>03 / LOGÍSTICA</span><h3>João Pedro</h3><p>Especialista em Operações Logísticas</p></div></article>
+        <article class="member-card"><img src="assets/nicolas.jpg" alt="Foto de Nicolas"><div class="member-info"><span>04 / TECNOLOGIA</span><h3>Nicolas</h3><p>Desenvolvedor Técnico</p></div></article>
+      </div>
+    </section>
+
+    <section class="section platform-section" id="plataformas">
+      <div class="platform-heading"><span class="eyebrow">ACESSO EM DIFERENTES DISPOSITIVOS</span><h2>Web + <em>Mobile</em></h2><p>A experiência proposta para cada perfil da operação.</p></div>
+      <div class="platform-grid">
+        <article class="platform-card web-card"><div class="device-label">▰ PAINEL WEB</div><div class="dashboard-mock"><div class="mock-sidebar"></div><div class="mock-main"><div class="mock-top"></div><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-chart"></div></div></div><h3>Gestor / Administrativo</h3><p>Mapa geral das entregas, indicadores operacionais, controle de estoque e relatórios de desempenho.</p></article>
+        <article class="platform-card mobile-card"><div class="device-label">▯ APLICATIVO MOBILE</div><div class="phone-mock"><div class="phone-notch"></div><small>ROTAFLUX</small><b>Sua rota em movimento.</b><div class="phone-map">⌖　⌖<br><br>　⌖　　⌖</div><div class="phone-progress"></div><small>Progresso da rota</small></div><h3>Motorista</h3><p>Visualização das rotas, registro de entregas, atualização de status e checklists.</p></article>
+      </div>
+      <p class="prototype-note">Demonstrações ilustrativas de interface. O site apresenta a proposta da plataforma; login, rastreamento real e integrações exigem desenvolvimento de backend e serviços externos.</p>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div><span class="eyebrow">VAMOS CONECTAR SUA OPERAÇÃO?</span><h2>Logística inteligente<br><em>começa com integração.</em></h2></div>
+      <a class="button button-primary" href="mailto:contato@rotaflux.com.br">Fale com a ROTAFLUX <span>→</span></a>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#inicio">ROTA<span>FLUX</span></a><p>Conectamos pessoas, processos e informações.</p><small>© <span id="year"></span> ROTAFLUX. Projeto conceitual.</small></footer>
+
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
+    <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" id="loginClose" aria-label="Fechar">×</button>
+      <span class="eyebrow">ÁREA DE ACESSO</span><h2 id="loginTitle">Bem-vindo à <em>ROTAFLUX</em></h2>
+      <p>Selecione o perfil para continuar.</p>
+      <div class="role-options"><button class="role-option" data-role="Gestor"><span>▦</span><b>Gestor</b><small>Painel administrativo</small></button><button class="role-option" data-role="Motorista"><span>▰</span><b>Motorista</b><small>Rotas e entregas</small></button></div>
+      <form id="loginForm"><label for="email">E-mail</label><input id="email" type="email" placeholder="seu@email.com" required><label for="password">Senha</label><input id="password" type="password" placeholder="Digite sua senha" required><button class="button button-primary submit-button" type="submit">Continuar <span>→</span></button></form>
+      <p class="login-feedback" id="loginFeedback">Escolha Gestor ou Motorista para identificar seu perfil.</p>
+      <small class="modal-disclaimer">Demonstração visual: autenticação real requer integração com servidor.</small>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
